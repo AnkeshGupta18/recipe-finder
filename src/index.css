@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.search {
+  margin-bottom: 20px;
+}
+
+.search input {
+  padding: 10px;
+  width: 250px;
+}
+
+.search button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.recipe-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.detail {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+.error {
+  margin-top: 15px;
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+
+.detail {
+  margin-top: 40px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.detail img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  display: block;
+  margin: 15px auto;
+}
+
+.detail ul {
+  padding-left: 20px;
+}
+
+.detail li {
+  margin-bottom: 6px;
+}
+
+.instructions {
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+  .search input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .search button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .detail {
+    padding: 15px;
+  }
+
+  .detail img {
+    max-width: 100%;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+
